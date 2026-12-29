@@ -14,7 +14,7 @@ workflows:
         - 'actions/setup-go@v7.1.0'
         - 'arduino/setup-task@v3.0.0'
         - 'cyclonedx/gh-gomod-generate-sbom@v2.0.0'
-        - 'softprops/action-gh-release@v3.0.6'
+        - 'softprops/action-gh-release@v3.1.0'
     '.github/workflows/verify-lockfile.yaml':
         - 'actions/checkout@v7.0.1'
 dependencies:
@@ -43,8 +43,8 @@ dependencies:
         commit: 'sha1-25dd0e34f4fe68f24cc83900b1fe3fe149efef98'
         owner_id: 27347476
         repo_id: 371068214
-    'softprops/action-gh-release@v3.0.6':
-        ref: 'v3.0.6'
-        commit: 'sha1-76df9a0d4636bcedaa4271df5a97749b18adabf5'
+    'softprops/action-gh-release@v3.1.0':
+        ref: 'v3.1.0'
+        commit: 'sha1-b8fc24e13ab96efed5a0dd7ec0e96411a26065e3'
         owner_id: 2242
         repo_id: 204253808
